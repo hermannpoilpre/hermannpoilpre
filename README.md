@@ -15,5 +15,5 @@ I design and operate resilient, secure, and cost-efficient cloud platforms and d
 - **Articles:** Real-world engineering retrospectives on [Medium](https://medium.com/@hermannpoilpre) (CI/CD, Cloud, Kubernetes, FinOps)
 
 #### Elsewhere
-- 💼 LinkedIn: [linkedin.com/in/YOUR_PROFILE](https://linkedin.com/in/hermann-poilpre)
-- ✍️ Medium: [medium.com/@YOUR_USERNAME](https://medium.com/@hermannpoilpre)
+- 💼 LinkedIn: [linkedin.com/in/hermann-poilpre](https://linkedin.com/in/hermann-poilpre)
+- ✍️ Medium: [medium.com/@hermannpoilpre](https://medium.com/@hermannpoilpre)
